@@ -1,0 +1,4 @@
+# optional, pulls in pytorch (several GB)
+ultralytics>=8.2
+
+easyocr>=1.7

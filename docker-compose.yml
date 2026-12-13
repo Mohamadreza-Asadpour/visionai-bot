@@ -1,0 +1,15 @@
+services:
+  visionai:
+    build: .
+    image: visionai:latest
+    container_name: visionai
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    tmpfs:
+      - /app/temp:size=256m
+    # ollama on the host? uncomment these two
+    # extra_hosts:
+    #   - "host.docker.internal:host-gateway"
