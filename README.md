@@ -278,11 +278,3 @@ Contributions, suggestions, and bug reports are welcome!
 This project is licensed under the **MIT License**.
 
 See the [LICENSE](LICENSE) file for details.
-
----
-
-\<p align="center">
-&#x20; \<b>VisionAI — See Beyond the Image. 👁️\</b>
-&#x20; \<br>
-&#x20; Built with Python, Computer Vision and AI.
-\</p>
